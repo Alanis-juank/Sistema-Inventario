@@ -1,0 +1,8 @@
+Laptop,10,850.50
+Mouse,25,15.75
+Teclado,18,32.40
+Monitor,12,210.99
+Impresora,5,175.00
+Auriculares,30,45.60
+Memoria USB,50,12.00
+Disco Duro Externo,8,95.80
